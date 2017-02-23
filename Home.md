@@ -1,1 +1,1 @@
-Welcome to the MagicMirror wiki!
+Välkomna till MagicMirror wiki!
